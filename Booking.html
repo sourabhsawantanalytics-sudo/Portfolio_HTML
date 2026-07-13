@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resort Booking</title>
+</head>
+
+<body>
+
+    <h1 align="center">Resort Booking Form</h1>
+
+    <hr>
+
+    <table width="100%" bgcolor="lightgreen">
+        <tr>
+            <td align="center">
+                <a href="Home.html">Home</a> |
+                <a href="about.html">About</a> |
+                <a href="booking.html">Booking</a> |
+                <a href="display.html">Display</a>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <form align="center">
+
+        <label for="name">Name :</label><br>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="mobile">Mobile Number :</label><br>
+        <input type="tel" id="mobile" name="mobile" required>
+        <br><br>
+
+        <label for="checkin">Check In :</label><br>
+        <input type="date" id="checkin" name="checkin" required>
+        <br><br>
+
+        <label for="checkout">Check Out :</label><br>
+        <input type="date" id="checkout" name="checkout" required>
+        <br><br>
+
+        <label for="persons">Number of Persons :</label><br>
+        <input type="number" id="persons" name="persons" min="1" required>
+        <br><br>
+
+        <label for="room">Room Type :</label><br>
+
+        <select id="room" name="room">
+            <option>Standard Room</option>
+            <option>Deluxe Room</option>
+            <option>Luxury Room</option>
+            <option>Suite Room</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Book Now">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>
